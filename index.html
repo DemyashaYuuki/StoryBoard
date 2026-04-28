@@ -461,7 +461,7 @@ html.dark .stack-card.soft{
 .form-surface{display:grid; gap:14px; padding:20px; border-radius:18px; background:var(--accent); border:1px solid var(--border)}
 .chat-panel .chat-box{max-height:420px}
 .setting-box{
-  padding:18px; border-radius:18px; background:var(--accent); border:1px solid var(--border)
+  padding:16px; border-radius:16px; background:var(--accent); border:1px solid var(--border)
 }
 .setting-box .muted{line-height:1.55}
 .utility-row{display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:space-between}
@@ -701,6 +701,970 @@ html.dark .header-card{
   background: rgba(8,14,24,.9) !important;
   border-bottom-color:#213654 !important;
 }
+/* Compact right-side settings cards */
+.settings-right-compact{
+  display:grid;
+  gap:16px;
+  align-content:start;
+}
+.settings-right-compact .setting-box,
+.settings-right-compact .panel,
+.settings-right-compact .stack-card{
+  padding:16px 18px !important;
+  min-height:auto !important;
+}
+.settings-right-compact .setting-line{
+  margin-bottom:10px !important;
+}
+.settings-right-compact .secondary-btn,
+.settings-right-compact .ghost-btn{
+  padding:12px 16px !important;
+}
+.settings-right-compact .input{
+  padding:12px 14px !important;
+}
+/* Balanced visual polish */
+:root{
+  --radius-lg:22px;
+  --radius-md:16px;
+  --page-max:1120px;
+}
+
+.page{
+  max-width:var(--page-max) !important;
+  padding:26px 22px 42px !important;
+}
+
+.header-inner{
+  max-width:var(--page-max) !important;
+}
+
+.panel,
+.menu-card,
+.story-card,
+.form-card,
+.page-hero,
+.stack-card,
+.home-utility-bar{
+  border-radius:var(--radius-lg) !important;
+}
+
+.input,
+.select,
+.textarea,
+.primary-btn,
+.secondary-btn,
+.danger-btn,
+.ghost-btn{
+  border-radius:var(--radius-md) !important;
+}
+
+.section-stack{
+  gap:20px !important;
+}
+
+.grid-2,
+.settings-grid,
+.content-grid-2,
+.editor-layout,
+.story-editor-grid{
+  gap:20px !important;
+}
+
+.panel{
+  padding:24px !important;
+}
+
+.title{
+  letter-spacing:-0.025em;
+}
+
+.subtitle,
+.muted,
+.helper-text,
+.page-text,
+.menu-card p{
+  line-height:1.55 !important;
+}
+
+.primary-btn,
+.secondary-btn,
+.danger-btn,
+.ghost-btn{
+  min-height:48px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+.footer-actions{
+  align-items:center;
+}
+
+/* More balanced settings page */
+.settings-grid,
+.grid-2{
+  grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr) !important;
+  align-items:start !important;
+}
+
+.setting-line{
+  margin-bottom:16px !important;
+}
+
+.setting-box{
+  padding:18px !important;
+  border-radius:18px !important;
+}
+
+.settings-right-compact{
+  gap:14px !important;
+}
+
+.settings-right-compact .setting-box,
+.settings-right-compact .panel,
+.settings-right-compact .stack-card{
+  padding:18px !important;
+  min-height:auto !important;
+}
+
+/* Better story cards */
+.story-list{
+  gap:18px !important;
+}
+
+.story-card{
+  padding:22px !important;
+}
+
+.story-card .story-cover{
+  margin-bottom:18px !important;
+}
+
+.story-cover{
+  min-height:132px;
+  border-radius:20px !important;
+}
+
+.story-cover strong{
+  max-width:78% !important;
+  line-height:1.15 !important;
+}
+
+.meta{
+  gap:10px 14px !important;
+  align-items:center;
+}
+
+.meta-chip,
+.pill{
+  border-radius:999px !important;
+}
+
+/* Join/editor page balance */
+.story-editor-grid{
+  grid-template-columns:minmax(0,1.06fr) minmax(340px,.94fr) !important;
+  align-items:start !important;
+}
+
+.story-meta-grid{
+  gap:14px !important;
+}
+
+.meta-box{
+  min-height:88px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.textarea{
+  min-height:128px !important;
+}
+
+/* Home cards */
+.home-actions-grid,
+.menu-grid{
+  gap:20px !important;
+}
+
+.menu-card{
+  min-height:260px;
+}
+
+.menu-icon{
+  width:56px !important;
+  height:56px !important;
+}
+
+/* Auth page balance */
+.auth-layout{
+  grid-template-columns:minmax(0,1.05fr) minmax(420px,.95fr) !important;
+}
+
+.hero-panel{
+  padding:54px !important;
+}
+
+.hero-box{
+  border-radius:26px !important;
+  min-height:610px !important;
+}
+
+.hero-image{
+  min-height:610px !important;
+}
+
+.form-side{
+  padding:44px 38px !important;
+}
+
+.form-card{
+  padding:28px !important;
+}
+
+/* Language and theme controls */
+.top-controls{
+  gap:10px !important;
+}
+
+.lang-btn,
+.control-btn{
+  border-radius:16px !important;
+}
+
+/* Make red exit buttons visually consistent but not too heavy */
+.logout-red-btn{
+  border-radius:16px !important;
+  min-width:150px;
+}
+
+/* Remove excessive empty visual height on right settings/cards */
+.settings-hero-image-panel .hero-box,
+.settings-hero-image-panel .hero-image{
+  min-height:360px !important;
+}
+
+/* Responsive balance */
+@media (max-width: 980px){
+  .auth-layout,
+  .grid-2,
+  .settings-grid,
+  .content-grid-2,
+  .editor-layout,
+  .story-editor-grid,
+  .home-actions-grid,
+  .menu-grid{
+    grid-template-columns:1fr !important;
+  }
+
+  .hero-panel{
+    display:none !important;
+  }
+
+  .form-side{
+    padding:84px 18px 32px !important;
+  }
+
+  .panel,
+  .menu-card,
+  .story-card{
+    padding:20px !important;
+  }
+}
+
+@media (max-width: 720px){
+  .page{
+    padding:20px 14px 34px !important;
+  }
+
+  .header-inner{
+    padding:14px !important;
+  }
+
+  .brand-icon{
+    width:46px !important;
+    height:46px !important;
+  }
+
+  .title{
+    font-size:28px !important;
+  }
+
+  .menu-card{
+    min-height:auto;
+  }
+
+  .logout-red-btn{
+    width:100%;
+  }
+}
+
+/* Optimized button icons */
+.primary-btn,
+.secondary-btn,
+.ghost-btn,
+.danger-btn,
+button.primary-btn,
+button.secondary-btn,
+button.ghost-btn,
+button.danger-btn,
+a.primary-btn,
+a.secondary-btn,
+a.ghost-btn,
+a.danger-btn{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:8px !important;
+  line-height:1.15;
+  white-space:normal;
+}
+
+.btn-mini-icon{
+  width:16px;
+  height:16px;
+  min-width:16px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 16px;
+  color:currentColor;
+  opacity:.96;
+  transform:translateY(.5px);
+}
+
+.btn-mini-icon svg{
+  width:16px;
+  height:16px;
+  display:block;
+  stroke:currentColor;
+}
+
+.primary-btn .btn-mini-icon,
+.logout-red-btn .btn-mini-icon,
+.danger-btn .btn-mini-icon{
+  color:currentColor;
+}
+
+.control-btn,
+.lang-btn,
+.lang-item{
+  gap:8px !important;
+}
+
+.control-btn .btn-mini-icon{
+  width:18px;
+  height:18px;
+  min-width:18px;
+}
+
+.control-btn .btn-mini-icon svg{
+  width:18px;
+  height:18px;
+}
+
+.icon-ready{
+  position:relative;
+}
+
+@media (max-width:720px){
+  .primary-btn,
+  .secondary-btn,
+  .ghost-btn,
+  .danger-btn{
+    width:100%;
+  }
+}
+/* Create page cleaned layout */
+.create-clean-page{
+  max-width:1180px !important;
+}
+
+.create-clean-page .back-row{
+  margin-bottom:20px !important;
+}
+
+.create-single-wide{
+  width:100%;
+  display:block;
+}
+
+.create-main-wide{
+  width:100% !important;
+  max-width:100% !important;
+  padding:34px 36px !important;
+}
+
+.create-main-wide .title,
+.create-main-wide .subtitle{
+  max-width:780px;
+}
+
+.create-main-wide .form-grid{
+  width:100% !important;
+  max-width:100% !important;
+  margin-top:20px;
+}
+
+.create-main-wide .input{
+  width:100% !important;
+  min-height:56px;
+}
+
+.create-main-wide .helper-text{
+  width:100%;
+  padding:18px 20px;
+  border-radius:18px;
+  background:var(--accent);
+  border:1px solid var(--border);
+  margin:0 !important;
+}
+
+.create-main-wide .primary-btn{
+  width:100%;
+  min-height:56px;
+}
+
+@media (max-width:720px){
+  .create-main-wide{
+    padding:24px 20px !important;
+  }
+}
+/* Settings page merged from requested screenshot */
+.settings-page-custom .back-row{
+  margin-bottom:18px !important;
+}
+
+.settings-layout-custom{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(340px,0.85fr);
+  gap:18px;
+  align-items:start;
+}
+
+.settings-left-panel{
+  padding:22px 22px 24px !important;
+}
+
+.settings-top-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:16px;
+  margin-bottom:18px;
+}
+
+.settings-gear-box{
+  width:60px;
+  height:60px;
+  border-radius:18px;
+  flex:0 0 auto;
+}
+
+.settings-chip{
+  align-self:flex-start;
+  margin-left:auto;
+}
+
+.settings-avatar-wrap{
+  margin:8px 0 16px;
+}
+
+.settings-avatar-wrap .avatar-circle,
+.settings-avatar-wrap .avatar-image{
+  width:84px !important;
+  height:84px !important;
+  font-size:36px !important;
+}
+
+.settings-preview-text{
+  margin-bottom:14px;
+}
+
+.settings-field-card{
+  background:var(--accent);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:18px 18px 16px;
+  margin-bottom:16px;
+}
+
+.settings-field-card label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:800;
+  color:var(--text);
+}
+
+.settings-field-card .input{
+  background:var(--panel);
+}
+
+.settings-field-note{
+  margin-top:8px;
+  font-size:13px;
+}
+
+.settings-logout-btn{
+  width:100%;
+  min-height:56px;
+  margin-top:4px;
+}
+
+.settings-right-stack{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.settings-side-card{
+  padding:18px !important;
+}
+
+.settings-side-card label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:800;
+  color:var(--text);
+}
+
+.settings-mini-subtitle{
+  margin-bottom:14px;
+}
+
+.settings-long-btn{
+  width:100%;
+  min-height:50px;
+}
+
+.settings-lang-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:0 18px;
+  border-radius:16px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  font-weight:700;
+  color:var(--text);
+}
+
+@media (max-width: 980px){
+  .settings-layout-custom{
+    grid-template-columns:1fr;
+  }
+}
+
+/* Settings compact right cards update */
+.settings-layout-custom{
+  align-items:start;
+}
+.settings-right-stack{
+  align-self:start;
+  align-content:start;
+}
+.settings-side-card{
+  padding:18px !important;
+  min-height:auto !important;
+  height:auto !important;
+}
+.settings-theme-card,
+.settings-language-card,
+.settings-genre-card{
+  padding:16px 18px 16px !important;
+}
+.settings-theme-card .settings-mini-subtitle{
+  margin-bottom:12px;
+}
+.settings-theme-card .settings-long-btn{
+  width:auto;
+  min-width:0;
+  padding-left:18px;
+  padding-right:18px;
+}
+.settings-language-card .settings-lang-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:0 18px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  background:var(--panel);
+  color:var(--text);
+  font-weight:700;
+  box-shadow:none;
+}
+.settings-genre-card .settings-genre-input{
+  width:100%;
+}
+
+
+/* Screenshot-matching settings + create pages */
+.settings-screenshot-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.16fr) minmax(330px,.94fr);
+  gap:18px;
+  align-items:start;
+}
+.settings-left-panel{
+  padding:24px 22px 22px !important;
+}
+.settings-top-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:16px;
+  margin-bottom:18px;
+}
+.settings-gear-box{
+  width:60px;
+  height:60px;
+  border-radius:18px;
+  flex:0 0 auto;
+}
+.settings-chip{
+  align-self:flex-start;
+}
+.settings-avatar-wrap{
+  margin:6px 0 14px;
+}
+.settings-avatar-wrap .avatar-circle,
+.settings-avatar-wrap .avatar-image{
+  width:84px !important;
+  height:84px !important;
+  font-size:36px !important;
+}
+.settings-preview-text{
+  margin-bottom:14px;
+}
+.settings-field-card{
+  background:var(--accent);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:18px 18px 16px;
+  margin-bottom:16px;
+}
+.settings-field-card label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:800;
+  color:var(--text);
+}
+.settings-field-card .input,
+.settings-side-card .input{
+  background:var(--panel);
+}
+.settings-field-note{
+  margin-top:8px;
+  font-size:13px;
+}
+.settings-logout-btn{
+  width:100%;
+  min-height:58px;
+  margin-top:2px;
+}
+.settings-right-screenshot{
+  display:grid;
+  gap:16px;
+  align-content:start;
+}
+.settings-side-card{
+  background:var(--accent);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:16px 18px !important;
+  min-height:auto !important;
+}
+.settings-side-card label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:800;
+  color:var(--text);
+}
+.settings-mini-subtitle{
+  margin-bottom:12px;
+  color:var(--muted);
+}
+.settings-long-btn{
+  width:auto;
+  min-width:0;
+  padding:0 18px;
+  min-height:48px;
+}
+.settings-lang-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:0 18px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  background:var(--panel);
+  color:var(--text);
+  font-weight:700;
+}
+.settings-genre-input{
+  width:100%;
+}
+
+.create-page-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.02fr) minmax(320px,.98fr);
+  gap:18px;
+  align-items:stretch;
+}
+.create-primary-card,
+.create-secondary-card{
+  padding:20px 22px !important;
+}
+.create-primary-card{
+  display:flex;
+  flex-direction:column;
+}
+.create-card-banner{
+  position:relative;
+  min-height:132px;
+  border-radius:28px;
+  padding:22px 96px 22px 18px;
+  background:linear-gradient(135deg,#5952d7 0%, #7c6cf0 45%, #9f8df8 100%);
+  color:#fff;
+  overflow:hidden;
+  margin-bottom:20px;
+}
+.create-card-banner::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 20% 10%, rgba(255,255,255,.18), transparent 26%), radial-gradient(circle at 82% 18%, rgba(255,255,255,.12), transparent 24%);
+  pointer-events:none;
+}
+.create-card-banner-copy,
+.create-card-banner-icon{position:relative; z-index:1;}
+.create-card-kicker{
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-bottom:4px;
+  opacity:.95;
+}
+.create-card-banner-title{
+  font-size:24px;
+  line-height:1.1;
+  font-weight:800;
+  max-width:360px;
+}
+.create-card-banner-icon{
+  position:absolute;
+  right:20px;
+  bottom:18px;
+  font-size:30px;
+  opacity:.95;
+}
+.create-card-title{
+  font-size:28px;
+  line-height:1.12;
+  margin:0 0 10px;
+}
+.create-card-text{
+  margin:0 0 18px;
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.55;
+}
+.create-story-form{
+  display:grid;
+  gap:14px;
+  margin-top:auto;
+}
+.create-form-field label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:800;
+}
+.create-story-input{
+  width:100%;
+  min-height:52px;
+  font-size:15px;
+}
+.create-form-note{
+  color:var(--muted);
+  line-height:1.55;
+}
+.create-story-submit{
+  width:100%;
+  min-height:52px;
+}
+.create-secondary-card{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  min-height:472px;
+}
+.create-secondary-icon-wrap{
+  margin-bottom:22px;
+}
+.create-secondary-icon{
+  width:110px;
+  height:110px;
+  border-radius:30px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(135deg,#5e57df 0%, #8977f4 100%);
+  color:#fff;
+  font-size:42px;
+  box-shadow:0 18px 40px rgba(102,92,231,.18) inset;
+}
+.create-secondary-title{
+  font-size:28px;
+  line-height:1.15;
+  margin:0 0 12px;
+  max-width:540px;
+}
+.create-secondary-text{
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.5;
+  max-width:520px;
+  margin:0;
+}
+
+@media (max-width: 920px){
+  .settings-screenshot-layout,
+  .create-page-layout{
+    grid-template-columns:1fr;
+  }
+  .create-secondary-card{
+    min-height:360px;
+  }
+}
+
+/* Create page compact size + settings return button */
+.create-page-layout{
+  max-width:1040px !important;
+  margin:0 auto !important;
+  grid-template-columns:minmax(0,.98fr) minmax(300px,.86fr) !important;
+  gap:18px !important;
+}
+
+.create-primary-card,
+.create-secondary-card{
+  padding:18px 20px !important;
+  border-radius:22px !important;
+}
+
+.create-card-banner{
+  min-height:108px !important;
+  border-radius:22px !important;
+  padding:18px 76px 18px 18px !important;
+  margin-bottom:18px !important;
+}
+
+.create-card-kicker{
+  font-size:12px !important;
+}
+
+.create-card-banner-title{
+  font-size:22px !important;
+  max-width:330px !important;
+}
+
+.create-card-banner-icon{
+  right:18px !important;
+  bottom:16px !important;
+  font-size:24px !important;
+}
+
+.create-card-title{
+  font-size:26px !important;
+  margin-bottom:10px !important;
+}
+
+.create-card-text{
+  font-size:16px !important;
+  margin-bottom:16px !important;
+}
+
+.create-story-form{
+  gap:12px !important;
+}
+
+.create-form-field label{
+  margin-bottom:8px !important;
+}
+
+.create-story-input{
+  min-height:48px !important;
+  font-size:14px !important;
+}
+
+.create-form-note{
+  font-size:15px !important;
+  line-height:1.45 !important;
+}
+
+.create-story-submit{
+  min-height:50px !important;
+}
+
+.create-secondary-card{
+  min-height:390px !important;
+}
+
+.create-secondary-icon{
+  width:86px !important;
+  height:86px !important;
+  border-radius:24px !important;
+  font-size:32px !important;
+}
+
+.create-secondary-icon-wrap{
+  margin-bottom:18px !important;
+}
+
+.create-secondary-title{
+  font-size:25px !important;
+  max-width:420px !important;
+}
+
+.create-secondary-text{
+  font-size:16px !important;
+  max-width:400px !important;
+}
+
+.settings-home-btn{
+  width:100%;
+  min-height:48px;
+  margin:0 0 18px;
+}
+
+@media (max-width: 920px){
+  .create-page-layout{
+    grid-template-columns:1fr !important;
+    max-width:720px !important;
+  }
+
+  .create-secondary-card{
+    min-height:300px !important;
+  }
+}
+
+@media (max-width: 720px){
+  .create-primary-card,
+  .create-secondary-card{
+    padding:16px !important;
+  }
+
+  .create-card-banner{
+    min-height:96px !important;
+  }
+}
 </style>
 </head>
 <body>
@@ -742,7 +1706,7 @@ const CORE = {
     appName:'Site storytelling multilíngue', title:'Histórias Colaborativas', subtitle:'Crie histórias incríveis, um parágrafo por vez',
     login:'Entrar', register:'Cadastrar', username:'Nome de usuário', name:'Nome', email:'Email', password:'Senha', confirmPassword:'Confirmar Senha',
     birthdate:'Data de Nascimento', favoriteGenre:'Género de História Favorito', createAccount:'Entrar', noAccount:'Não tem uma conta?', haveAccount:'Já tem uma conta?',
-    loginHelp:'Entre para começar a escrever', registerHelp:'Crie sua conta para começar', logout:'Sair', switchAccount:'Trocar de conta',
+    loginHelp:'Entre para começar a escrever', registerHelp:'Crie sua conta para começar', logout:'Sair', switchAccount:'Terminar sessão',
     createNewStory:'Criar Nova História', joinExistingStory:'Juntar-se a História', readCompletedStories:'Ler Histórias Completas',
     settings:'Configurações', welcome:'Bem-vindo', backToHome:'Voltar ao Início', storyTitle:'Título da História', storyTitlePlaceholder:'Digite um título para sua história...',
     createStory:'Criar História', availableStories:'Histórias Disponíveis', noAvailableStories:'Nenhuma história disponível no momento.',
@@ -838,7 +1802,7 @@ const EXTRA_DEFAULTS = {
   leftStory: "You left the story",
   yourGenre: "Your genre",
   profilePreview: "Your profile preview",
-  ageRestriction: "This site is for adults. If you are under 16, you cannot enter."
+  ageRestriction: "This site is for adults. If you are under 14, you cannot enter."
 };
 
 function t(lang){
@@ -913,7 +1877,7 @@ function genreLabel(value, tr){
   };
   return map[value] || value || '—';
 }
-function isAtLeast16(birthdate){
+function isAtLeast14(birthdate){
   if(!birthdate) return false;
   const birth = new Date(birthdate + 'T00:00:00');
   if(Number.isNaN(birth.getTime())) return false;
@@ -923,7 +1887,7 @@ function isAtLeast16(birthdate){
   if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birth.getDate())) {
     age--;
   }
-  return age >= 16;
+  return age >= 14;
 }
 function icon(name, className=''){
   return `<i class="bi bi-${name}${className ? ' ' + className : ''}" aria-hidden="true"></i>`;
@@ -957,7 +1921,7 @@ function appChrome(inner){
         ${LANGS.map(([code,flag,name])=>`<button class="lang-item ${state.language===code?'active':''}" data-lang="${code}"><span class="row"><span class="flag flag-${flag}" aria-hidden="true"></span><span>${esc(name)}</span></span>${state.language===code?icon('check-lg'):''}</button>`).join('')}
       </div>
     </div>
-    <button class="control-btn" id="themeBtn" aria-label="theme">${state.theme==='light'?icon('moon-stars-fill','icon-only'):icon('sun-fill','icon-only')}</button>
+    <button class="control-btn" id="themeBtn" aria-label="theme">${state.theme==='light'?icon('moon-fill','icon-only'):icon('sun-fill','icon-only')}</button>
   </div>${inner}`;
 }
 function authLayout(mode='login', opts={}){
@@ -1173,42 +2137,49 @@ function renderCreate(){
   const stories=getActiveStories();
   const story = draftId ? stories.find(s=>String(s.id)===String(draftId)) : null;
   const user = getCurrentUser();
+
   const inner = story ? renderStoryEditor(story, true) : `
     ${backRow()}
-    <div class="grid-2">
-      <div class="panel">
-        ${storyCover(tr.pageCreateTitle, tr.createNewStory, 'pencil-square')}
-        <div class="title" style="font-size:34px;margin-top:18px">${esc(tr.createNewStory)}</div>
+    <div class="create-single-wide">
+      <div class="panel create-main-wide">
+        <div class="title" style="font-size:34px;margin-top:0">${esc(tr.createNewStory)}</div>
         <div class="subtitle">${esc(tr.pageCreateText)}</div>
+
         <form id="createStoryForm" class="form-grid">
-          <div><label>${esc(tr.storyTitle)}</label><input class="input" name="title" placeholder="${esc(tr.storyTitlePlaceholder)}"></div>
+          <div>
+            <label>${esc(tr.storyTitle)}</label>
+            <input class="input" name="title" placeholder="${esc(tr.storyTitlePlaceholder)}">
+          </div>
+
           <div class="helper-text form-compact-note">${esc(tr.createDesc)}</div>
+
           <button class="primary-btn" type="submit">${esc(tr.createStory)}</button>
         </form>
       </div>
-      ${emptyState('lightbulb-fill', tr.pageCreateTitle, tr.pageCreateText)}
     </div>`;
-  return appChrome(`${renderHeader(tr.createNewStory, user?.username||'')}<main class="page">${inner}</main>`);
+
+  return appChrome(`${renderHeader(tr.createNewStory, user?.username||'')}<main class="page create-clean-page">${inner}</main>`);
 }
+
 function renderJoin(){
   const tr=t(state.language);
   const storyId = new URLSearchParams(location.hash.split('?')[1]||'').get('id');
   const active=getActiveStories();
   if(storyId){
     const story=active.find(s=>String(s.id)===String(storyId));
-    return appChrome(`${renderHeader(tr.joinExistingStory, tr.joinSub)}<main class="page">${backRow()}${story?renderStoryEditor(story,false):emptyState('inbox-fill', tr.emptyActiveTitle, tr.emptyActiveText)}</main>`);
+    return appChrome(`${renderHeader(tr.joinExistingStory, tr.joinSub)}<main class="page">${backRow()}${story?renderStoryEditor(story,false):emptyState('📭', tr.emptyActiveTitle, tr.emptyActiveText)}</main>`);
   }
   return appChrome(`${renderHeader(tr.joinExistingStory, tr.joinSub)}<main class="page section-stack">
     ${backRow()}
     <div class="panel"><div class="title" style="font-size:34px">${esc(tr.availableStories)}</div><div class="subtitle">${esc(tr.pageJoinText || tr.joinSub)}${getPreferredGenre() ? ' • ' + esc(genreLabel(getPreferredGenre(), tr)) : ''}</div>
-      <div class="story-list">${active.length?active.map(storyListCard).join(''):emptyState('inbox-fill', tr.emptyActiveTitle, tr.emptyActiveText)}</div>
+      <div class="story-list">${active.length?active.map(storyListCard).join(''):emptyState('📭', tr.emptyActiveTitle, tr.emptyActiveText)}</div>
     </div>
   </main>`);
 }
 function storyListCard(story){
   const tr=t(state.language);
   return `<div class="story-card">
-    ${storyCover(story.title||tr.currentStory, tr.createdBy, 'sparkles')}
+    ${storyCover(story.title||tr.currentStory, tr.createdBy, '✨')}
     <h3>${esc(story.title||tr.currentStory)}</h3>
     <div class="meta">
       <span>${esc(tr.creator || tr.createdBy)}: <strong>${esc(story.creatorName)}</strong></span>
@@ -1257,7 +2228,7 @@ function renderStoryEditor(story, createdView){
   const storyMessages = story.chatMessages || [];
   return `<div class="story-editor-grid">
     <div class="panel">
-      <div class="story-hero">${storyCover(story.title||tr.currentStory, isCreator ? tr.createNewStory : tr.joinExistingStory, isCreator ? 'pencil-square' : 'sparkles')}</div>
+      <div class="story-hero">${storyCover(story.title||tr.currentStory, isCreator ? tr.createNewStory : tr.joinExistingStory, isCreator ? '✏️' : '✨')}</div>
       <div class="row space-between"><div><div class="title" style="font-size:30px;margin-bottom:6px">${esc(story.title||tr.currentStory)}</div><div class="meta"><span>${esc(tr.creator || tr.createdBy)}: <strong>${esc(story.creatorName)}</strong></span><span>${story.participants.length} ${esc(tr.participants)}</span></div></div><span class="pill">${story.completed?esc(tr.done):esc(tr.writing)}</span></div>
       <div class="story-meta-grid">
         <div class="meta-box"><div class="muted">${esc(tr.creator || tr.createdBy)}</div><strong>${esc(story.creatorName)}</strong></div>
@@ -1283,41 +2254,83 @@ function renderStoryEditor(story, createdView){
         </div>
         ${!isCreator ? `<div class="subtitle" style="margin-top:12px;margin-bottom:0">${esc(tr.onlyCreatorCanFinish)}</div>`:''}
       </div>
-      <div class="panel">
-        <div class="title" style="font-size:26px">${esc(tr.chat)}</div>
-        <div class="chat-box" id="chatBox">${storyMessages.length?storyMessages.map(m=>`<div class="chat-message">${m.avatar?`<div class="small-avatar"><img src="${esc(m.avatar)}"></div>`:`<div class="small-avatar">${esc(m.author.charAt(0).toUpperCase())}</div>`}<div class="chat-bubble"><div class="chat-author">${esc(m.author)}</div><div>${esc(m.text)}</div></div></div>`).join(''):`<div class="empty">${esc(tr.noMessages)}</div>`}</div>
-        <form id="chatForm" class="row" data-story-id="${esc(story.id)}" style="margin-top:12px">
-          <input class="input" name="message" placeholder="${esc(tr.chatPlaceholder)}">
-          <button class="primary-btn" type="submit">${esc(tr.send)}</button>
-        </form>
+            <div class="panel settings-hero-image-panel">
+        <div class="hero-box">
+          <div class="hero-image"></div>
+          <div class="hero-overlay">
+            <div class="hero-chips">
+              <span class="chip">${esc(tr.heroWrite)}</span>
+              <span class="chip">${esc(tr.heroConnect)}</span>
+              <span class="chip">${esc(tr.heroCreate)}</span>
+            </div>
+            <h2 style="font-size:38px;margin:0 0 10px">${esc(tr.title)}</h2>
+            <p style="font-size:18px;opacity:.92;max-width:560px;margin:0 0 18px">${esc(tr.subtitle)}</p>
+            <div class="hero-chips">
+              <span class="chip">${esc(tr.heroStories)}</span>
+              <span class="chip">${esc(tr.heroWithAuthors)}</span>
+              <span class="chip">${esc(tr.heroUnique)}</span>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
   </div>`;
 }
 function renderSettings(){
   const tr=t(state.language), user=getCurrentUser();
-  return appChrome(`${renderHeader(tr.settings, tr.settingsSub)}<main class="page section-stack">
+  const currentLangLabel = (LANGS.find(l=>l[0]===state.language)||[])[2] || '';
+  const themeLabel = state.theme==='light' ? tr.switchToDark : tr.switchToLight;
+
+  return appChrome(`${renderHeader(tr.settings, tr.settingsSub)}<main class="page section-stack settings-page-custom">
     ${backRow()}
-    <div class="grid-2">
-      <div class="panel">
-        ${storyCover(tr.pageSettingsTitle, tr.settings, 'gear-fill')}
-        <div class="title" style="font-size:30px;margin-top:18px">${esc(tr.accountSettings)}</div>
-        <div class="subtitle">${esc(tr.pageSettingsText || tr.settingsSub)}</div>
-        <div class="avatar-uploader" style="justify-content:flex-start">
-          <label for="settingsAvatarInput">${avatarHTML(user)}</label>
+    <div class="settings-layout-custom">
+      <div class="panel settings-left-panel">
+        <div class="settings-top-row">
+          <div class="menu-icon settings-gear-box">${icon('gear')}</div>
+          <span class="meta-chip settings-chip">${icon('shield-lock')} ${esc(tr.accountSettings)}</span>
+        </div>
+
+        <div class="settings-avatar-wrap">
+          <label for="settingsAvatarInput" class="settings-avatar-label">${avatarHTML(user)}</label>
           <input id="settingsAvatarInput" type="file" accept="image/*" class="hidden">
         </div>
-        <div class="helper-text">${esc(tr.profilePreview)}</div>
-        <div class="setting-line"><label>${esc(tr.username)}</label><input class="input" value="${esc(user?.username||'')}" disabled><div class="muted" style="font-size:13px">${esc(tr.usernameFixed)}</div></div>
-        <div class="setting-line"><label>${esc(tr.email)}</label><input class="input" value="${esc(user?.email||'')}" disabled></div>
-        <div class="setting-line"><label>${esc(tr.birthdate)}</label><input class="input" value="${esc(user?.birthdate||'')}" disabled></div>
-        <button class="ghost-btn" id="switchAccountBtn">${esc(tr.switchAccount)}</button>
+
+        <div class="helper-text settings-preview-text">${esc(tr.profilePreview)}</div>
+
+        <div class="settings-field-card">
+          <label>${esc(tr.username)}</label>
+          <input class="input" value="${esc(user?.username||'')}" disabled>
+          <div class="muted settings-field-note">${esc(tr.usernameFixed)}</div>
+        </div>
+
+        <div class="settings-field-card">
+          <label>${esc(tr.email)}</label>
+          <input class="input" value="${esc(user?.email||'')}" disabled>
+        </div>
+
+        <div class="settings-field-card">
+          <label>${esc(tr.birthdate)}</label>
+          <input class="input" value="${esc(user?.birthdate||'')}" disabled>
+        </div>
+
+        <button class="ghost-btn logout-red-btn settings-logout-btn" id="switchAccountBtn">${esc(tr.switchAccount)}</button>
       </div>
-      <div class="panel">
-        <div class="title" style="font-size:30px">${esc(tr.siteSettings)}</div>
-        <div class="setting-line"><label>${esc(tr.theme)}</label><button class="secondary-btn" id="themeLocalBtn">${state.theme==='light'?esc(tr.switchToDark):esc(tr.switchToLight)}</button></div>
-        <div class="setting-line"><label>${esc(tr.language)}</label><div class="muted">${esc((LANGS.find(l=>l[0]===state.language)||[])[2]||'')}</div></div>
-        <div class="setting-line"><label>${esc(tr.yourGenre)}</label><input class="input" value="${esc(genreLabel(user?.favoriteGenre||'', tr))}" disabled></div>
+
+      <div class="settings-right-stack">
+        <div class="panel settings-side-card settings-theme-card">
+          <label>${esc(tr.theme)}</label>
+          <div class="subtitle settings-mini-subtitle">${esc(tr.siteSettingsSub || tr.settingsSub || tr.settings)}</div>
+          <button class="secondary-btn settings-long-btn" id="themeLocalBtn">${esc(themeLabel)}</button>
+        </div>
+
+        <div class="panel settings-side-card settings-language-card">
+          <label>${esc(tr.language)}</label>
+          <div class="settings-lang-pill">${esc(currentLangLabel)}</div>
+        </div>
+
+        <div class="panel settings-side-card settings-genre-card">
+          <label>${esc(tr.yourGenre)}</label>
+          <input class="input settings-genre-input" value="${esc(genreLabel(user?.favoriteGenre||'', tr))}" disabled>
+        </div>
       </div>
     </div>
   </main>`);
@@ -1374,26 +2387,40 @@ function renderCreate(){
   const stories=getActiveStories();
   const story = draftId ? stories.find(s=>String(s.id)===String(draftId)) : null;
   const user = getCurrentUser();
-  const inner = story ? renderStoryEditor(story, true) : `
-    <div class="content-grid-2">
-      <div class="stack-card soft">
-        <div class="utility-row">
-          <div class="menu-icon">${icon('pencil-square')}</div>
-          <span class="meta-chip">${icon('bookmark-check')} ${esc(tr.createNewStory)}</span>
-        </div>
-        <h2 class="section-title">${esc(tr.createNewStory)}</h2>
-        <p class="section-subtitle">${esc(tr.pageCreateText)}</p>
-        <form id="createStoryForm" class="form-grid">
-          <div><label>${esc(tr.storyTitle)}</label><input class="input" name="title" placeholder="${esc(tr.storyTitlePlaceholder)}"></div>
-          <div class="form-surface">
-            <div class="helper-text">${esc(tr.createDesc)}</div>
-            <button class="primary-btn" type="submit">${esc(tr.createStory)}</button>
+  if(story){
+    return appChrome(`${renderHeader(tr.createNewStory, user?.username||'')}<main class="page"><div class="page-shell">${backRow()}${renderStoryEditor(story, true)}</div></main>`);
+  }
+  return appChrome(`${renderHeader(tr.createNewStory, user?.username||'')}<main class="page"><div class="page-shell">
+    ${backRow()}
+    <div class="create-page-layout">
+      <section class="stack-card create-primary-card">
+        <div class="create-card-banner">
+          <div class="create-card-banner-copy">
+            <div class="create-card-kicker">${esc(tr.createNewStory)}</div>
+            <div class="create-card-banner-title">${esc(tr.pageCreateTitle || tr.createNewStory)}</div>
           </div>
+          <div class="create-card-banner-icon">${icon('pencil-fill','icon-only')}</div>
+        </div>
+        <h2 class="create-card-title">${esc(tr.createNewStory)}</h2>
+        <p class="create-card-text">${esc(tr.pageCreateText || tr.createDesc)}</p>
+        <form id="createStoryForm" class="create-story-form">
+          <div class="create-form-field">
+            <label>${esc(tr.storyTitle)}</label>
+            <input class="input create-story-input" name="title" placeholder="${esc(tr.storyTitlePlaceholder)}">
+          </div>
+          <div class="create-form-note">${esc(tr.createDesc)}</div>
+          <button class="primary-btn create-story-submit" type="submit">${esc(tr.createStory)}</button>
         </form>
-      </div>
-      <div class="empty-wrap">${emptyState('lightbulb-fill', tr.pageCreateTitle, tr.pageCreateText)}</div>
-    </div>`;
-  return appChrome(`${renderHeader(tr.createNewStory, user?.username||'')}${`<main class="page"><div class="page-shell">${backRow()}${pageHero(tr.pageCreateTitle, tr.createNewStory, tr.pageCreateText, tr.createDesc, tr.storyTitlePlaceholder)}${inner}</div></main>`}`);
+      </section>
+      <aside class="stack-card create-secondary-card">
+        <div class="create-secondary-icon-wrap">
+          <div class="create-secondary-icon">${icon('lightbulb-fill','icon-only')}</div>
+        </div>
+        <h3 class="create-secondary-title">${esc(tr.pageCreateTitle || tr.createNewStory)}</h3>
+        <p class="create-secondary-text">${esc(tr.pageCreateText || tr.createDesc)}</p>
+      </aside>
+    </div>
+  </div></main>`);
 }
 
 function renderJoin(){
@@ -1531,34 +2558,54 @@ function renderStoryEditor(story, createdView){
 
 function renderSettings(){
   const tr=t(state.language), user=getCurrentUser();
+  const currentLangLabel = (LANGS.find(l=>l[0]===state.language)||[])[2] || state.language;
+  const themeLabel = state.theme==='light' ? tr.switchToDark : tr.switchToLight;
   return appChrome(`${renderHeader(tr.settings, tr.settingsSub)}<main class="page"><div class="page-shell">
-    ${backRow()}
-    ${pageHero(tr.settings, tr.pageSettingsTitle, tr.pageSettingsText || tr.settingsSub, tr.siteSettings, tr.settingsSub)}
-    <div class="content-grid-2">
-      <section class="stack-card soft">
-        <div class="utility-row">
-          <div class="menu-icon">${icon('person-gear')}</div>
-          <span class="meta-chip">${icon('shield-check')} ${esc(tr.accountSettings)}</span>
+    <div class="settings-layout-custom settings-screenshot-layout">
+      <section class="stack-card soft settings-left-panel">
+        <div class="settings-top-row">
+          <div class="menu-icon settings-gear-box">${icon('person-gear')}</div>
+          <span class="meta-chip settings-chip">${icon('shield-check')} ${esc(tr.accountSettings)}</span>
         </div>
-        <div class="avatar-uploader" style="justify-content:flex-start">
+        <a class="secondary-btn settings-home-btn" href="#/">${icon('arrow-left-short','icon-inline')} ${esc(tr.backToHome)}</a>
+        <div class="avatar-uploader settings-avatar-wrap" style="justify-content:flex-start">
           <label for="settingsAvatarInput">${avatarHTML(user)}</label>
           <input id="settingsAvatarInput" type="file" accept="image/*" class="hidden">
         </div>
-        <div class="helper-text">${esc(tr.profilePreview)}</div>
-        <div class="setting-box"><label>${esc(tr.username)}</label><input class="input" value="${esc(user?.username||'')}" disabled><div class="muted" style="font-size:13px">${esc(tr.usernameFixed)}</div></div>
-        <div class="setting-box"><label>${esc(tr.email)}</label><input class="input" value="${esc(user?.email||'')}" disabled></div>
-        <div class="setting-box"><label>${esc(tr.birthdate)}</label><input class="input" value="${esc(user?.birthdate||'')}" disabled></div>
-        <button class="ghost-btn" id="switchAccountBtn">${esc(tr.switchAccount)}</button>
-      </section>
-      <section class="stack-card">
-        <div class="utility-row">
-          <div class="menu-icon">${icon('gear-fill')}</div>
-          <span class="meta-chip">${icon('sliders')} ${esc(tr.siteSettings)}</span>
+        <div class="helper-text settings-preview-text">${esc(tr.profilePreview)}</div>
+        <div class="settings-field-card">
+          <label>${esc(tr.username)}</label>
+          <input class="input" value="${esc(user?.username||'')}" disabled>
+          <div class="muted settings-field-note">${esc(tr.usernameFixed)}</div>
         </div>
-        <div class="setting-box"><label>${esc(tr.theme)}</label><p class="muted">${esc(tr.settingsSub)}</p><button class="secondary-btn" id="themeLocalBtn">${state.theme==='light'?esc(tr.switchToDark):esc(tr.switchToLight)}</button></div>
-        <div class="setting-box"><label>${esc(tr.language)}</label><div class="muted">${esc((LANGS.find(l=>l[0]===state.language)||[])[2]||'')}</div></div>
-        <div class="setting-box"><label>${esc(tr.yourGenre)}</label><input class="input" value="${esc(genreLabel(user?.favoriteGenre||'', tr))}" disabled></div>
+        <div class="settings-field-card">
+          <label>${esc(tr.email)}</label>
+          <input class="input" value="${esc(user?.email||'')}" disabled>
+        </div>
+        <div class="settings-field-card">
+          <label>${esc(tr.birthdate)}</label>
+          <input class="input" value="${esc(user?.birthdate||'')}" disabled>
+        </div>
+        <button class="ghost-btn logout-red-btn settings-logout-btn" id="switchAccountBtn">${icon('box-arrow-right','icon-inline')} ${esc(tr.switchAccount)}</button>
       </section>
+
+      <div class="settings-right-stack settings-right-screenshot">
+        <section class="stack-card settings-side-card settings-theme-card">
+          <label>${esc(tr.theme)}</label>
+          <div class="subtitle settings-mini-subtitle">${esc(tr.pageSettingsText || tr.settingsSub)}</div>
+          <button class="secondary-btn settings-long-btn" id="themeLocalBtn">${icon(state.theme==='light'?'moon-fill':'sun-fill','icon-inline')} ${esc(themeLabel)}</button>
+        </section>
+
+        <section class="stack-card settings-side-card settings-language-card">
+          <label>${esc(tr.language)}</label>
+          <div class="settings-lang-pill">${esc(currentLangLabel)}</div>
+        </section>
+
+        <section class="stack-card settings-side-card settings-genre-card">
+          <label>${esc(tr.yourGenre)}</label>
+          <input class="input settings-genre-input" value="${esc(genreLabel(user?.favoriteGenre||'', tr))}" disabled>
+        </section>
+      </div>
     </div>
   </div></main>`);
 }
@@ -1600,6 +2647,7 @@ function render(){
   if(route==='/join') bindJoin();
   if(route==='/read') bindRead();
   if(route==='/settings') bindSettings();
+  scheduleButtonIconRefresh();
 }
 function bindCommon(){
   const langBtn=byId('langBtn'), langMenu=byId('langMenu'), themeBtn=byId('themeBtn');
@@ -1619,9 +2667,9 @@ function bindLogin(){
     const username=(fd.get('username')||'').toString().trim();
     const password=(fd.get('password')||'').toString();
     const tr=t(state.language);
-    if(!username || !password){ byId('app').innerHTML=authLayout('login',{error:tr.requiredFields}); bindCommon(); bindLogin(); return; }
+    if(!username || !password){ byId('app').innerHTML=authLayout('login',{error:tr.requiredFields}); bindCommon(); bindLogin(); scheduleButtonIconRefresh(); return; }
     const user=getUsers().find(u=>u.username===username && u.password===password);
-    if(!user){ byId('app').innerHTML=authLayout('login',{error:tr.loginError}); bindCommon(); bindLogin(); return; }
+    if(!user){ byId('app').innerHTML=authLayout('login',{error:tr.loginError}); bindCommon(); bindLogin(); scheduleButtonIconRefresh(); return; }
     setCurrentUser(user); location.hash='#/';
   };
 }
@@ -1647,10 +2695,10 @@ function bindRegister(){
       byId('app').innerHTML=authLayout('register',{error:tr.requiredFields});
       bindCommon();
       bindRegister();
-      return;
+      scheduleButtonIconRefresh(); return;
     }
 
-    if(!isAtLeast16(birthdate)){
+    if(!isAtLeast14(birthdate)){
       byId('app').innerHTML=authLayout('register',{
         birthdateUnderage:true,
         birthdateMessage:tr.ageRestriction || 'És menor de idade.',
@@ -1658,7 +2706,7 @@ function bindRegister(){
       });
       bindCommon();
       bindRegister();
-      return;
+      scheduleButtonIconRefresh(); return;
     }
 
     const stamp = Date.now();
@@ -1835,6 +2883,86 @@ function bindEditorActions(){
     alert(tr.leftStory);
     location.hash='#/join';
   };
+}
+
+
+/* Optimized button icons */
+function iconSVG(type){
+  const icons = {
+    login:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>`,
+    user:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>`,
+    logout:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>`,
+    settings:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1a7 7 0 0 0-1.7-1L14.5 3h-5l-.3 3.1a7 7 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.5a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.3 3.1h5l.3-3.1a7 7 0 0 0 1.7-1l2.4 1 2-3.4-2-1.5c.1-.3.1-.7.1-1z"/></svg>`,
+    plus:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`,
+    edit:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>`,
+    read:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 0 4 23V5.5A2.5 2.5 0 0 1 6.5 3z"/></svg>`,
+    users:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.2a4 4 0 0 1 0 7.6"/></svg>`,
+    back:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>`,
+    send:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>`,
+    check:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>`,
+    trash:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>`,
+    theme:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>`,
+    story:`<svg viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v16H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M8 8h8"/><path d="M8 12h6"/></svg>`
+  };
+  return icons[type] || icons.story;
+}
+
+function buttonIconType(el){
+  if(!el) return null;
+  if(el.classList?.contains('lang-btn') || el.classList?.contains('lang-item')) return null;
+
+  const text = (el.textContent || '').trim().toLowerCase();
+  const id = (el.id || '').toLowerCase();
+  const href = (el.getAttribute && (el.getAttribute('href') || '').toLowerCase()) || '';
+  const formId = el.closest && el.closest('form') ? (el.closest('form').id || '').toLowerCase() : '';
+
+  if(id === 'themebtn' || id === 'themelocalbtn' || text.includes('modo escuro') || text.includes('modo claro') || text.includes('dark') || text.includes('light')) return 'theme';
+  if(id.includes('logout') || id.includes('switchaccount') || text.includes('sair') || text.includes('terminar sessão') || text.includes('terminar sessao') || text.includes('logout') || text.includes('выход')) return 'logout';
+  if(id.includes('settings') || href.includes('/settings') || text.includes('configura') || text.includes('settings') || text.includes('настрой')) return 'settings';
+  if(text.includes('voltar') || text.includes('back') || text.includes('назад')) return 'back';
+  if(id.includes('delete') || text.includes('excluir') || text.includes('apagar') || text.includes('delete') || text.includes('удал')) return 'trash';
+  if(id.includes('finish') || text.includes('concluir') || text.includes('finalizar') || text.includes('complete') || text.includes('finish') || text.includes('готов')) return 'check';
+  if(formId === 'chatform' || text.includes('enviar') || text.includes('send') || text.includes('отправ')) return 'send';
+  if(formId === 'paragraphform' || text.includes('adicionar parágrafo') || text.includes('adicionar paragrafo')) return 'edit';
+  if(formId === 'loginform' || text.includes('entrar') || text.includes('login') || text.includes('iniciar sessão') || text.includes('iniciar sessao') || text.includes('войти')) return 'login';
+  if(formId === 'registerform' || text.includes('cadastrar') || text.includes('registar') || text.includes('registrar') || text.includes('criar conta') || text.includes('register') || text.includes('регистра')) return 'user';
+  if(href.includes('/create') || text.includes('criar') || text.includes('nova') || text.includes('novo') || text.includes('começar') || text.includes('comecar') || text.includes('create') || text.includes('создать')) return 'plus';
+  if(href.includes('/join') || text.includes('juntar') || text.includes('join') || text.includes('присоедин')) return 'users';
+  if(href.includes('/read') || text.includes('ler') || text.includes('read') || text.includes('читать')) return 'read';
+  if(text.includes('história') || text.includes('historia') || text.includes('story') || text.includes('истор')) return 'story';
+
+  return 'story';
+}
+
+function applyButtonIcons(){
+  const selector = [
+    'button',
+    'a.primary-btn',
+    'a.secondary-btn',
+    'a.ghost-btn',
+    'a.danger-btn'
+  ].join(',');
+
+  document.querySelectorAll(selector).forEach((el)=>{
+    const type = buttonIconType(el);
+    el.querySelectorAll('.btn-mini-icon').forEach(icon => icon.remove());
+
+    if(!type) {
+      el.classList.remove('icon-ready');
+      return;
+    }
+
+    const span = document.createElement('span');
+    span.className = 'btn-mini-icon';
+    span.setAttribute('aria-hidden','true');
+    span.innerHTML = iconSVG(type);
+    el.prepend(span);
+    el.classList.add('icon-ready');
+  });
+}
+
+function scheduleButtonIconRefresh(){
+  requestAnimationFrame(applyButtonIcons);
 }
 
 window.addEventListener('hashchange', render);
