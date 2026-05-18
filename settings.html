@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Settings · Collaborative Stories</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png"><link rel="apple-touch-icon" href="assets/img/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main class="container page stack">
+    <div class="section-head">
+      <div>
+        <h1 data-i18n="settingsTitle">Settings</h1>
+        <p class="muted" data-i18n="settingsSubtitle">Manage your profile, account security and visual theme.</p>
+      </div>
+    </div>
+
+    <div id="settingsMsg"></div>
+
+    <div id="easterSettingsPanel"></div>
+
+    <section class="settings-grid">
+      <form id="profileForm" class="panel form-grid">
+        <h2><i class="bi bi-person-circle"></i> <span data-i18n="profile">Profile</span></h2>
+        <div class="center">
+          <label for="avatarInput" style="cursor:pointer">
+            <div id="avatarBox"></div>
+          </label>
+          <input id="avatarInput" type="file" accept="image/*" class="hidden">
+        </div>
+        <div>
+          <label data-i18n="name">Name</label>
+          <input id="username" class="input">
+        </div>
+        <div>
+          <label data-i18n="email">Email</label>
+          <input id="email" class="input" type="email">
+        </div>
+        <div>
+          <label data-i18n="bio">Bio</label>
+          <textarea id="bio" class="textarea"></textarea>
+        </div>
+        <div>
+          <label data-i18n="favouriteGenres">Favourite genres</label>
+          <input id="prefs" class="input" data-i18n-placeholder="prefsPlaceholder" placeholder="Drama, Fantasy">
+        </div>
+        <button class="btn primary"><i class="bi bi-check2-circle"></i><span data-i18n="saveProfile">Save profile</span></button>
+      </form>
+
+      <form id="passwordForm" class="panel form-grid">
+        <h2><i class="bi bi-shield-lock"></i> <span data-i18n="passwordSection">Password</span></h2>
+        <div>
+          <label data-i18n="currentPassword">Current password</label>
+          <input id="oldPassword" class="input" type="password">
+        </div>
+        <div>
+          <label data-i18n="newPassword">New password</label>
+          <input id="newPassword" class="input" type="password">
+        </div>
+        <div>
+          <label data-i18n="confirmNewPassword">Confirm new password</label>
+          <input id="confirmPassword" class="input" type="password">
+        </div>
+        <button class="btn primary"><i class="bi bi-key"></i><span data-i18n="changePassword">Change password</span></button>
+      </form>
+    </section>
+
+    <section id="themesSection" class="panel theme-studio">
+      <div class="section-head compact">
+        <div>
+          <h2><i class="bi bi-palette2"></i> <span data-i18n="themesTitle">Theme studio</span></h2>
+          
+        </div>
+
+      </div>
+      <div id="themesGrid" class="theme-grid"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/settings.js"></script>
+</body>
+</html>
